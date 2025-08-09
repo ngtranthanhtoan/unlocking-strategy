@@ -38,16 +38,17 @@ Across all these lessons, three universal truths emerge:
 
 ## 📚 References & Suggested Reading
 
-- **The Art of War** — Sun Tzu (Timeless tactics)
-- **On War** — Carl von Clausewitz (Military strategy foundations)
-- **Good Strategy/Bad Strategy** — Richard Rumelt (Modern business application)
-- **The 33 Strategies of War** — Robert Greene (Historical examples)
-- **Thinking in Systems** — Donella Meadows (Systems depth)
-- **The Fifth Discipline** — Peter Senge (Organizational learning)
-- **Boyd: The Fighter Pilot Who Changed the Art of War** — Robert Coram (OODA origins)
-- **The Innovator’s Dilemma** — Clayton Christensen (Disruption)
-- **Antifragile** — Nassim Nicholas Taleb (Resilience)
-- **Thinking, Fast and Slow** — Daniel Kahneman (Cognitive biases)
+- **The Art of War** — Sun Tzu [Link book](https://www.amazon.com/Art-War-Penguin-Classics-Deluxe/dp/0143105752) (Timeless tactics)
+- **On War** — Carl von Clausewitz [Link book](https://www.amazon.com/War-Princeton-Paperbacks-Carl-Clausewitz/dp/0691018545) (Military strategy foundations)
+- **Good Strategy/Bad Strategy** — Richard Rumelt [Link book](https://www.amazon.com/Good-Strategy-Bad-Difference-Matters-ebook/dp/B004J4WKEC) (Modern business application)
+- **The Strategist: Be the Leader Your Business Needs** — Cynthia A. Montgomery [Link book](https://www.amazon.com/Strategist-Leader-Your-Business-Needs-ebook/dp/B006I1J50G)
+- **The 33 Strategies of War** — Robert Greene [Link book](https://www.amazon.com/33-Strategies-War-Robert-Greene/dp/0143112783) (Historical examples)
+- **Thinking in Systems** — Donella Meadows [Link book](https://www.amazon.com/Thinking-Systems-Donella-H-Meadows/dp/1603580557) (Systems depth)
+- **The Fifth Discipline** — Peter Senge [Link book](https://www.amazon.com/Fifth-Discipline-Practice-Learning-Organization/dp/0385517254) (Organizational learning)
+- **Boyd: The Fighter Pilot Who Changed the Art of War** — Robert Coram [Link book](https://www.amazon.com/Boyd-Fighter-Pilot-Who-Changed-ebook/dp/B00FORA54A/ref=sr_1_1) (OODA origins)
+- **The Innovator’s Dilemma** — Clayton Christensen [Link book](https://www.amazon.com/Innovators-Dilemma-New-Foreword-Technologies-ebook/dp/B0C9JSTM33/ref=sr_1_1) (Disruption)
+- **Antifragile** — Nassim Nicholas Taleb [Link book](https://www.amazon.com/Antifragile-Things-That-Gain-Disorder-ebook/dp/B0083DJWGO) (Resilience)
+- **Thinking, Fast and Slow** — Daniel Kahneman [Link book](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman-ebook/dp/B00555X8OA/ref=sr_1_1) (Cognitive biases)
 
 ---
 
