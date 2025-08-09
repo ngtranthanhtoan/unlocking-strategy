@@ -82,4 +82,4 @@ Strategic patience is not laziness — it’s the art of **compressing time** so
 
 ---
 
-➡️ Next: **Lesson 10 — Systems Thinking: Solving the Structure Behind the Problem**
+➡️ Next: [Lesson 10 — Systems Thinking: Solving the Structure Behind the Problem](10_lesson_10_systems_thinking.md)

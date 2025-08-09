@@ -100,4 +100,4 @@ Real strategy is not about ambition. It’s about **clarity, concentration, and 
 
 ---
 
-➡️ Next: **Lesson 2 — Leverage: Doing More With Less**
+➡️ Next: [Lesson 2 — Leverage: Doing More With Less](02_lesson_2_leverage.md)

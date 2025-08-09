@@ -107,4 +107,4 @@ Airbnb started with labor (founders hosting) and code (platform building), but n
 
 ---
 
-➡️ Next: **Lesson 3 — Strategic Trade-offs: You Can’t Do Everything**
+➡️ Next: [Lesson 3 — Strategic Trade-offs: You Can’t Do Everything](03_lesson_3_tradeoffs.md)

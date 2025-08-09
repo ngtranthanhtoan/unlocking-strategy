@@ -98,4 +98,4 @@ Strategic positioning is the art of standing where competition is weakest and **
 
 ---
 
-➡️ Next: **Lesson 8 — Strategic Deception: Shaping Perception and Reactions**
+➡️ Next: [Lesson 8 — Strategic Deception: Shaping Perception and Reactions](08_lesson_8_strategic_deception.md)

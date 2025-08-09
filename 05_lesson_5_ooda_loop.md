@@ -94,4 +94,4 @@ In strategy, speed without thought is reckless — but thought without speed is 
 
 ---
 
-➡️ Next: **Lesson 6 — The Center of Gravity: Striking Where It Matters Most**
+➡️ Next: [Lesson 6 — The Center of Gravity: Striking Where It Matters Most](06_lesson_6_center_of_gravity.md)

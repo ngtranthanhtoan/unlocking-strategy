@@ -107,4 +107,4 @@ Trade-offs aren’t a weakness — they are **the discipline that makes strategy
 
 ---
 
-➡️ Next: **Lesson 4 — Second-Order Thinking: Seeing Beyond the Obvious**
+➡️ Next: [Lesson 4 — Second-Order Thinking: Seeing Beyond the Obvious](04_lesson_4_second_order_thinking.md)

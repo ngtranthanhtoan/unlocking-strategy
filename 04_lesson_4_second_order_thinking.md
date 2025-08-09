@@ -88,4 +88,4 @@ By training yourself to think beyond the obvious, you avoid hidden dangers and u
 
 ---
 
-➡️ Next: **Lesson 5 — The OODA Loop: Outsmarting Through Speed and Adaptation**
+➡️ Next: [Lesson 5 — The OODA Loop: Outsmarting Through Speed and Adaptation](05_lesson_5_ooda_loop.md)

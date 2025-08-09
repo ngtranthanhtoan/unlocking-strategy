@@ -89,4 +89,4 @@ By thinking in systems, you stop playing whack-a-mole and start redesigning the 
 
 ---
 
-➡️ Next: **Lesson 11 — Compounding Advantage: Turning Small Edges into Big Wins**
+➡️ Next: [Lesson 11 — Compounding Advantage: Turning Small Edges into Big Wins](11_lesson_11_compounding_advantage.md)

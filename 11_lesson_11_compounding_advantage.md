@@ -85,4 +85,4 @@ In strategy, compounding advantage means setting up systems where **time works f
 
 ---
 
-➡️ Next: **Lesson 12 — The Final Recall and Strategic References**
+➡️ Next: [Lesson 12 — The Final Recall and Strategic References](12_lesson_12_final_recall_and_references.md)

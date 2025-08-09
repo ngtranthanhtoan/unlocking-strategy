@@ -83,4 +83,4 @@ Winning is often not about more moves — it’s about finding **the one move th
 
 ---
 
-➡️ Next: **Lesson 7 — Strategic Positioning: Owning Ground Others Can’t Reach**
+➡️ Next: [Lesson 7 — Strategic Positioning: Owning Ground Others Can’t Reach](07_lesson_7_strategic_positioning.md)

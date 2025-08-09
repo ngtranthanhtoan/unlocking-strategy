@@ -89,4 +89,4 @@ Strategic deception is about making your opponent’s reality different from you
 
 ---
 
-➡️ Next: **Lesson 9 — Strategic Patience: Waiting for the Moment That Matters**
+➡️ Next: [Lesson 9 — Strategic Patience: Waiting for the Moment That Matters](09_lesson_9_strategic_patience.md)
