@@ -1,4 +1,6 @@
-# Introduction
+# Unlocking Strategy: Leverage, Patience, and the Art of Decisive Moves
+
+## Introduction
 
 > “Strategy is the art of making choices under uncertainty, turning limited resources into decisive advantage.”  
 > — Anonymous Strategist
