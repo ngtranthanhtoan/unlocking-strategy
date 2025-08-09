@@ -45,18 +45,18 @@ Across twelve core lessons (plus a final recap), you will learn to:
 
 ## 📖 Table of Contents
 
-- **01 — What Strategy Is**: [Lesson 1](01_lesson_1_what_strategy_is.md)
-- **02 — Leverage**: [Lesson 2](02_lesson_2_leverage.md)
-- **03 — Trade-offs**: [Lesson 3](03_lesson_3_tradeoffs.md)
-- **04 — Second-Order Thinking**: [Lesson 4](04_lesson_4_second_order_thinking.md)
-- **05 — OODA Loop**: [Lesson 5](05_lesson_5_ooda_loop.md)
-- **06 — Center of Gravity**: [Lesson 6](06_lesson_6_center_of_gravity.md)
-- **07 — Strategic Positioning**: [Lesson 7](07_lesson_7_strategic_positioning.md)
-- **08 — Strategic Deception**: [Lesson 8](08_lesson_8_strategic_deception.md)
-- **09 — Strategic Patience**: [Lesson 9](09_lesson_9_strategic_patience.md)
-- **10 — Systems Thinking**: [Lesson 10](10_lesson_10_systems_thinking.md)
-- **11 — Compounding Advantage**: [Lesson 11](11_lesson_11_compounding_advantage.md)
-- **12 — Final Recall and References**: [Lesson 12](12_lesson_12_final_recall_and_references.md)
+- **01 — What Strategy Is**: [Lesson 1](01_lesson_1_what_strategy_is.md#lesson-1-the-essence-of-strategy--strategy--ambition)
+- **02 — Leverage**: [Lesson 2](02_lesson_2_leverage.md#lesson-2-leverage--doing-more-with-less)
+- **03 — Trade-offs**: [Lesson 3](03_lesson_3_tradeoffs.md#lesson-3-strategic-trade-offs--you-cant-do-everything)
+- **04 — Second-Order Thinking**: [Lesson 4](04_lesson_4_second_order_thinking.md#lesson-4-second-order-thinking--seeing-beyond-the-obvious)
+- **05 — OODA Loop**: [Lesson 5](05_lesson_5_ooda_loop.md#lesson-5-the-ooda-loop--outsmarting-through-speed-and-adaptation)
+- **06 — Center of Gravity**: [Lesson 6](06_lesson_6_center_of_gravity.md#lesson-6-the-center-of-gravity--striking-where-it-matters-most)
+- **07 — Strategic Positioning**: [Lesson 7](07_lesson_7_strategic_positioning.md#lesson-7-strategic-positioning--owning-ground-others-cant-reach)
+- **08 — Strategic Deception**: [Lesson 8](08_lesson_8_strategic_deception.md#lesson-8-strategic-deception--shaping-perception-and-reactions)
+- **09 — Strategic Patience**: [Lesson 9](09_lesson_9_strategic_patience.md#lesson-9-strategic-patience--waiting-for-the-moment-that-matters)
+- **10 — Systems Thinking**: [Lesson 10](10_lesson_10_systems_thinking.md#lesson-10-systems-thinking--solving-the-structure-behind-the-problem)
+- **11 — Compounding Advantage**: [Lesson 11](11_lesson_11_compounding_advantage.md#lesson-11-compounding-advantage--turning-small-edges-into-big-wins)
+- **12 — Final Recall and References**: [Lesson 12](12_lesson_12_final_recall_and_references.md#lesson-12-final-recall-and-strategic-references)
 
 ---
 
