@@ -43,6 +43,23 @@ Across twelve core lessons (plus a final recap), you will learn to:
 
 ---
 
+## 📖 Table of Contents
+
+- **01 — What Strategy Is**: [Lesson 1](01_lesson_1_what_strategy_is.md)
+- **02 — Leverage**: [Lesson 2](02_lesson_2_leverage.md)
+- **03 — Trade-offs**: [Lesson 3](03_lesson_3_tradeoffs.md)
+- **04 — Second-Order Thinking**: [Lesson 4](04_lesson_4_second_order_thinking.md)
+- **05 — OODA Loop**: [Lesson 5](05_lesson_5_ooda_loop.md)
+- **06 — Center of Gravity**: [Lesson 6](06_lesson_6_center_of_gravity.md)
+- **07 — Strategic Positioning**: [Lesson 7](07_lesson_7_strategic_positioning.md)
+- **08 — Strategic Deception**: [Lesson 8](08_lesson_8_strategic_deception.md)
+- **09 — Strategic Patience**: [Lesson 9](09_lesson_9_strategic_patience.md)
+- **10 — Systems Thinking**: [Lesson 10](10_lesson_10_systems_thinking.md)
+- **11 — Compounding Advantage**: [Lesson 11](11_lesson_11_compounding_advantage.md)
+- **12 — Final Recall and References**: [Lesson 12](12_lesson_12_final_recall_and_references.md)
+
+---
+
 ## 🛠 How to Use This Book
 
 1. **One Chapter at a Time** – Each lesson is self-contained. Don’t rush. Digest and apply before moving on.
